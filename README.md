@@ -2,7 +2,8 @@
 
 First run simulation script and then merge data to retrieve the formatted simulation data for analysis.
 
-simulation is Python based \\
+simulation is Python based
+
 merge data is bash based
 
 Simulation you can just run
