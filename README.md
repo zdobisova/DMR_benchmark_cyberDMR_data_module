@@ -6,7 +6,7 @@ python simulated_data.py
 ```
 Automatically saves results in `/out` directory. 
 
-Afterwards, results need to be merged using the `merge_simulated_samples.sh` script, which takes input and output dirs as arguments:
+Afterwards, results need to be merged using the `merge_simulated_samples.sh` script, which takes input dir and format of output file as argument:
 
 
 ```bash
