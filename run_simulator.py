@@ -17,7 +17,7 @@ cmd = ["python", "simulated_data.py"]
 subprocess.run(cmd)
 
 # run merge script
-cmd = ["bash", "merge_simulated_samples.sh", "/out", "cyberDMR"]
+cmd = ["bash", "merge_simulated_samples.sh", "out"]
 subprocess.run(cmd)
 
 # gather results in output file
