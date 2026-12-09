@@ -13,11 +13,11 @@ args = argument_parser.parse_args()
 output_filename = args.output.split("data=")[1]
 
 # run simulator
-cmd = "python simulated_data.py"
+cmd = ["python", "simulated_data.py"]
 subprocess.run(cmd)
 
 # run merge script
-cmd = "bash merge_simulated_samples.sh /out cyberDMR"
+cmd = ["bash", "merge_simulated_samples.sh", "/out", "cyberDMR"]
 subprocess.run(cmd)
 
 # gather results in output file
