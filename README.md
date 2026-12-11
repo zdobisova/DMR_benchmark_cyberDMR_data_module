@@ -6,11 +6,11 @@ python simulated_data.py
 ```
 Automatically saves results in `/out` directory. 
 
-Afterwards, results need to be merged using the `merge_simulated_samples.sh` script, which takes input and output dirs as arguments:
+Afterwards, results need to be merged using the `merge_simulated_samples.sh` script, which takes input dir and format of output file as argument:
 
 
 ```bash
-bash merge_simulated_samples.sh <input_dir> <format> --group1 control --group2 treatment
+bash merge_simulated_samples.sh <input_dir> <format>
 ```
 Where `format` can be: `cyberDMR | HOME | Metilene | BSmooth | DSS"`
 If format is not specified, the script saves in all formats.
