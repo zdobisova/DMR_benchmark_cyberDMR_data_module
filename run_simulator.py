@@ -38,7 +38,7 @@ for file in metilene_results:
     else:
         metilene_out = pd.merge(metilene_out, df, on=["chr", "start"], how="outer")
 
-metilene_out.to_csv(f"{results_dir}/formatted_Metilene/merged_metilene_results.tsv", sep="\t", index=False)
+metilene_out.to_csv(f"{results_dir}/formatted_Metilene/metilene.tsv", sep="\t", index=False)
 # zip up results to tar ball
 with tarfile.open(f"{output_filename}", "w:gz") as tar:
     tar.add(f"{results_dir}", arcname="results")
