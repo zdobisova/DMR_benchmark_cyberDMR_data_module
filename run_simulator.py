@@ -39,6 +39,18 @@ for file in metilene_results:
         metilene_out = pd.merge(metilene_out, df, on=["chr", "start"], how="outer")
 
 metilene_out.to_csv(f"{results_dir}/formatted_Metilene/metilene.tsv", sep="\t", index=False)
+
+# rename results dir: formatted_Metilene -> metilene
+dirs_to_rename = os.listdir(f"{results_dir}")
+for dir in dirs_to_rename:
+    if dir.startswith("formatted_"):
+        new_name = dir.removeprefix("formatted_").lower()
+        os.rename(f"{results_dir}/{dir}", f"{results_dir}/{new_name}")
+
+# add ground truth to results
+ground_truth_path = f"./out/DMRs.txt"
+subprocess.call(["cp", ground_truth_path, f"{results_dir}/ground_truth.txt"])
+
 # zip up results to tar ball
 with tarfile.open(f"{output_filename}", "w:gz") as tar:
     tar.add(f"{results_dir}", arcname="results")

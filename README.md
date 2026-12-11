@@ -33,3 +33,13 @@ results/
 ```
 
 Each `noh_sorted_<sample>.tsv` is a headerless, tool-specific version of one sample. The combined Metilene file contains methylation values for all samples, aligned by chromosome and start position.
+
+## Debugging script
+Removes current ./out directory, runs simulation and saves output to cyberdmr.tar.gz
+```bash
+# run
+rm -rf ./out && python run_simulator.py --output_dir ./out --name cyberDMR_sim --output data=out/cyberdmr.tar.gz
+
+# check tar archive
+tar -tzf cyberdmr.tar.gz
+```
